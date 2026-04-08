@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduStream | Online Learning Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <style>
+        .swiper { width: 100%; height: 500px; }
+        .swiper-slide { display: flex; align-items: center; justify-content: center; background-size: cover; background-position: center; position: relative; }
+        .swiper-slide::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); }
+        .hero-content { position: relative; z-index: 10; text-align: center; color: white; }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <nav class="bg-white shadow-lg sticky top-0 z-[100]">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <a href="#" class="text-3xl font-extrabold text-blue-600 tracking-tight">EduStream</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-10 font-medium text-gray-700">
+                    <a href="courses.html" class="hover:text-blue-600 transition">Courses</a>
+                    <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="login.html" class="text-gray-700 font-medium hover:text-blue-600">Login</a>
+                    <a href="signup.html" class="bg-blue-600 text-white px-6 py-2.5 rounded-full font-bold hover:bg-blue-700 transition shadow-md">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide" style="background-image: url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=1600')">
+                <div class="hero-content px-4">
+                    <h1 class="text-5xl md:text-6xl font-bold mb-4">Master Your Future</h1>
+                    <p class="text-xl mb-8 max-w-2xl mx-auto">Learn from the world's best instructors in technology, business, and design.</p>
+                    <a href="courses.html" class="bg-yellow-500 hover:bg-yellow-600 text-black px-8 py-3 rounded-lg font-bold text-lg transition">Explore Courses</a>
+                </div>
+            </div>
+            <div class="swiper-slide" style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1600')">
+                <div class="hero-content px-4">
+                    <h1 class="text-5xl md:text-6xl font-bold mb-4">Learn Anywhere, Anytime</h1>
+                    <p class="text-xl mb-8 max-w-2xl mx-auto">Flexible learning paths designed to fit your busy lifestyle.</p>
+                    <a href="#" class="bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-bold text-lg transition">Get Started</a>
+                </div>
+            </div>
+        </div>
+        <div class="swiper-button-next text-white"></div>
+        <div class="swiper-button-prev text-white"></div>
+        <div class="swiper-pagination"></div>
+    </div>
+
+    <section id="courses" class="py-20 max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-gray-800">Featured Courses</h2>
+            <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="html.webp" class="w-full h-48 object-cover" alt="Web Dev" style="width: 100%;">
+                <div class="p-6">
+                    
+                    <h3 class="text-xl font-bold mt-2">HTML Course</h3>
+                    <p class="text-gray-600 mt-2">Learn HTML From Our Platform</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-900">Rs. 1000</span>
+                        <button class="text-blue-600 font-bold hover:underline">Enroll Now →</button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="css.webp" class="w-full h-48 object-cover" alt="Design">
+                <div class="p-6">
+                    
+                    <h3 class="text-xl font-bold mt-2">CSS Course</h3>
+                    <p class="text-gray-600 mt-2">Learn CSS From Our platform</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-900">Rs. 1500</span>
+                        <button class="text-blue-600 font-bold hover:underline">Enroll Now →</button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="java.jpg" class="w-full h-48 object-cover" alt="Marketing">
+                <div class="p-6">
+                   
+                    <h3 class="text-xl font-bold mt-2">Java Course</h3>
+                    <p class="text-gray-600 mt-2">Learn Java From Our Platform</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-900">Rs.2000</span>
+                        <button class="text-blue-600 font-bold hover:underline">Enroll Now →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="c++.webp" class="w-full h-48 object-cover" alt="Web Dev">
+                <div class="p-6">
+                                       <h3 class="text-xl font-bold mt-2">C++ Course</h3>
+                    <p class="text-gray-600 mt-2">Learn C++ From Our Platform</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-900">Rs.1500</span>
+                        <button class="text-blue-600 font-bold hover:underline">Enroll Now →</button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="ios development.jpg" class="w-full h-48 object-cover" alt="Design">
+                <div class="p-6">
+                    
+                    <h3 class="text-xl font-bold mt-2">IOS</h3>
+                    <p class="text-gray-600 mt-2">Learn IOS From Our Platform</p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-900">Rs.2500</span>
+                        <button class="text-blue-600 font-bold hover:underline">Enroll Now →</button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="python.jpg" class="w-full h-48 object-cover" alt="Marketing">
+                <div class="p-6">
+                                       <h3 class="text-xl font-bold mt-2">Python Course</h3>
+                    <p class="text-gray-600 mt-2">Learn Python From Our Platform </p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-900">Rs.5000</span>
+                        <button class="text-blue-600 font-bold hover:underline">Enroll Now →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-start">
+            <div class="bg-white p-8 rounded-2xl shadow-lg">
+                <h2 class="text-3xl font-bold mb-6">Send us a Message</h2>
+                <form action="#" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700">Full Name</label>
+                        <input type="text" class="w-full mt-1 p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none" placeholder="John Doe">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700">Email Address</label>
+                        <input type="email" class="w-full mt-1 p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none" placeholder="john@example.com">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700">Message</label>
+                        <textarea rows="4" class="w-full mt-1 p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 outline-none" placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-700 transition">Submit Request</button>
+                </form>
+            </div>
+
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">Our Location</h2>
+                    <div class="flex items-start space-x-4 mb-4">
+                        <i class="fas fa-map-marker-alt text-blue-600 text-xl mt-1"></i>
+                        <p class="text-gray-600">Sahari Binpur, Binpur,<br>West Bengal 721515, India</p>
+                    </div>
+                    <div class="flex items-center space-x-4 mb-4">
+                        <i class="fas fa-phone text-blue-600 text-xl"></i>
+                        <p class="text-gray-600">+91 9641158532</p>
+                    </div>
+                </div>
+                
+                <div class="rounded-2xl overflow-hidden shadow-lg h-72">
+                    <iframe 
+                        width="100%" 
+                        height="100%" 
+                        frameborder="0" 
+                        scrolling="no" 
+                        marginheight="0" 
+                        marginwidth="0" 
+                        src="https://maps.google.com/maps?q=Sahari%20Binpur,%20Binpur,%20West%20Bengal%20721515&t=&z=13&ie=UTF8&iwloc=&output=embed">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1">
+                <h3 class="text-2xl font-bold text-blue-400 mb-4">EduStream</h3>
+                <p class="text-gray-400">Empowering learners worldwide with accessible, high-quality online education.</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-gray-400">
+                    <li><a href="#" class="hover:text-white transition">About Us</a></li>
+                    <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+                <div class="flex space-x-4 text-2xl">
+                    <a href="https://www.facebook.com/share/1Go4fq14FS/" class="text-gray-400 hover:text-blue-500 transition"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/width_txnu?igsh=bG9rMWhtYm82ZW42" class="text-gray-400 hover:text-pink-500 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/subhadip-mahanta-17548326a?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="text-gray-400 hover:text-blue-400 transition"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.facebook.com/share/1Go4fq14FS/" class="text-gray-400 hover:text-white transition"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4">Newsletter</h4>
+                <div class="flex">
+                    <input type="email" placeholder="Email" class="bg-gray-800 border-none rounded-l-lg p-2 w-full outline-none">
+                    <button class="bg-blue-600 px-4 rounded-r-lg hover:bg-blue-700 transition">Go</button>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500 text-sm">
+            &copy; 2026 EduStream E-Learning. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true,
+            pagination: { el: ".swiper-pagination", clickable: true },
+            navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+            autoplay: { delay: 5000 },
+        });
+    </script>
+</body>
+</html>
